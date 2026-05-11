@@ -54,3 +54,52 @@ The frontend communicates with a REST API backend via HTTP requests.
 ---
 
 ## 📁 Project Structure
+src/
+├── app/
+│ ├── components/
+│ ├── services/
+│ │ ├── client.service.ts
+│ │ ├── contract.service.ts
+│ │ └── payment.service.ts
+│ ├── models/
+│ ├── pages/
+│ └── app.module.ts
+├── assets/
+├── environments/
+
+
+---
+
+## 🚀 Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/HajarBoulmane/assurance-frontend.git
+cd assurance-frontend
+2️⃣ Install dependencies
+npm install
+3️⃣ Run the application
+ng serve
+
+Then open:
+
+http://localhost:4200
+🔗 Backend Connection
+
+Make sure the Spring Boot backend is running on:
+
+http://localhost:8080
+
+Update API URLs inside Angular services if needed.
+
+📡 API Communication Example
+getClients(): Observable<Client[]> {
+  return this.http.get<Client[]>(`${this.apiUrl}/clients`);
+}
+👩‍🎓 Academic Context
+
+This project was developed as part of the module:
+
+Architecture JEE & Middleware – ENSET Mohammedia
+
+
