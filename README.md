@@ -1,27 +1,56 @@
-# AssuranceFrontend
+# 📌 Assurance Management System (Frontend)
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.3.11.
+## 🧾 Description
 
-## Development server
+This project is a **frontend web application built with Angular** for managing an insurance system.  
+It is part of a full-stack architecture using **Spring Boot (backend)** and **Angular (frontend)**.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+The application allows users to interact with an insurance platform where they can manage:
+- 👤 Clients
+- 📄 Insurance contracts (Auto, Health, Housing)
+- 💳 Payments related to contracts
 
-## Code scaffolding
+The frontend communicates with a REST API backend via HTTP requests.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 🏗️ Architecture
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- **Frontend:** Angular  
+- **Backend:** Spring Boot REST API  
+- **Communication:** REST (JSON over HTTP)
 
-## Running unit tests
+---
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## ⚙️ Features
 
-## Running end-to-end tests
+### 👤 Client Management
+- Create new clients
+- View list of clients
+- Manage client information
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### 📄 Contract Management
+- Auto insurance contracts
+- Health insurance contracts
+- Housing insurance contracts
+- Track contract status (VALID, IN_PROGRESS, etc.)
 
-## Further help
+### 💳 Payment Management
+- Add payments for contracts
+- Track payment history
+- Different payment types (monthly, annual, etc.)
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+---
+
+## 🧑‍💻 Tech Stack
+
+- Angular
+- TypeScript
+- HTML / CSS
+- RxJS
+- Angular Services (HttpClient)
+- Spring Boot REST API (backend)
+
+---
+
+## 📁 Project Structure
